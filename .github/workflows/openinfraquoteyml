@@ -1,0 +1,13 @@
+- name: OpenInfraQuote
+  # You may pin to the exact commit or the version.
+  # uses: terrateamio/openinfraquote-action@6ce7f258c71e3104b75ca438a731c4f6d45d4593
+  uses: terrateamio/openinfraquote-action@v1
+  with:
+    # Path to the Terraform JSON plan file
+    plan-path: # optional, default is tfplan.json
+    # Whether to comment the result on the pull request
+    comment-on-pr: # optional, default is true
+    # GitHub token for commenting on pull requests
+    github-token: # optional, default is ${{ github.token }}
+    # Optional region for oiq price
+    region: # optional, default is 
